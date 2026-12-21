@@ -773,6 +773,8 @@ Diamond-Polished Subsystems: Aristeia & Accrual © 2024, Diamond Recreational St
 
 Diamond Spheres: Magical Organizations, © 2025, Diamond Recreational Studios; Author: Steven Alpert.
 
+Expanded Heritages for 1e: Kobolds, © 2026, Diamond Recreational Studios; Author: Steven Alpert.
+
 Expanded Spheres: Baron’s Lost Apocrypha, © 2022 Studio M—, Authors: Matt Daley
 
 Expanded Spheres: Cardcaster's Gamble, © 2022 Studio M—, Authors: Matt Daley

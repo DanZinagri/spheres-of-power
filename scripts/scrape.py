@@ -179,6 +179,20 @@ PAGE_NOTES = {
         (r"^\[\[Alternate Racial Traits(?: \(DRS\))?\]\][ \t]*$",
          "\n[[Arcane Discoveries (DRS)]]\n[[Organizations|Magical Organizations]]"),
     ],
+    # hand-entered Expanded Heritages for 1e: Kobolds (extras/kobold-drs.md, extras/kobold-paragon.md)
+    "sphere-races": [
+        (r"^\| \[\[Fenghuang\]\] \|.*$",
+         "\n| [[Kobold (DRS)]] | Kobolds are small reptilian humanoids who draw their power from a draconic (or other) benefactor. |"),
+    ],
+    "standard-races": [
+        (r"^# Kobolds[ \t]*$",
+         "\n\n**See Also:** [[Kobold (DRS)]], the kobold rebuilt as a full player race with heritages, subraces, "
+         "ancestry feats, and the [[Kobold Paragon]] prestige class."),
+    ],
+    "legal:start": [
+        (r"^Diamond Spheres: Magical Organizations, © 2025, Diamond Recreational Studios; Author: Steven Alpert\.[ \t]*$",
+         "\n\nExpanded Heritages for 1e: Kobolds, © 2026, Diamond Recreational Studios; Author: Steven Alpert."),
+    ],
 }
 
 # Hand-entered content from books the wiki covers only partly, merged into the generated pages

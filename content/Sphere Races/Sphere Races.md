@@ -21,6 +21,7 @@ See the [[Racial Feats]] page for additional feats and character options for the
 | [[Created]] | Created are artificial creatures. |
 | [[Cuazaj]] | Cuazaj are majestic, dragon-like humanoids. |
 | [[Fenghuang]] | Fenghuang are intelligent birds. |
+| [[Kobold (DRS)]] | Kobolds are small reptilian humanoids who draw their power from a draconic (or other) benefactor. |
 | [[Leshy]] | Leshy are stout tree-people. |
 | [[Sidhier]] | Sidhier are humanoids with distant fey ancestry. |
 | [[Tatulani]] | Tatulani are sizable insectoids. |
